@@ -1,0 +1,106 @@
+body{
+    margin:0;
+    padding:0;
+    background:#dcdcdc;
+    overflow:hidden;
+    font-family:Arial;
+}
+
+#contenedor{
+    position:relative;
+    width:1920px;
+    height:1050px;
+    margin:auto;
+    background:#dcdcdc;
+}
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+#logo{
+    position:absolute;
+    left:12px;
+    top:31px;
+
+    width:940px;
+    height:auto;
+}
+
+/* ========================= */
+/* BOTON JUGAR */
+/* ========================= */
+
+#btnJugar{
+    position:absolute;
+
+    left:856px;
+    top:595px;
+
+    width:242px;
+    height:89px;
+
+    border:none;
+    cursor:pointer;
+
+    font-size:30px;
+    font-family:Arial;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+
+    background:white;
+    border-radius:10px;
+
+    transition:0.2s;
+}
+
+#btnJugar:hover{
+    transform:scale(1.03);
+}
+
+#btnJugar img{
+    width:52px;
+    height:52px;
+}
+
+/* ========================= */
+/* BOTON SALIR */
+/* ========================= */
+
+#btnSalir{
+    position:absolute;
+
+    left:80px;
+    top:871px;
+
+    width:194px;
+    height:68px;
+
+    border:none;
+    cursor:pointer;
+
+    font-size:30px;
+    font-family:Arial;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    background:white;
+    border-radius:10px;
+
+    transition:0.2s;
+}
+
+#btnSalir:hover{
+    transform:scale(1.03);
+}
+
+#btnSalir img{
+    width:44px;
+    height:44px;
+}

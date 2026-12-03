@@ -1,0 +1,348 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial;
+    background:url('../imagenes/fondo2.png') center center / cover no-repeat fixed;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+.overlay{
+    width:100%;
+    min-height:100vh;
+    background:rgba(0,0,0,0.18);
+}
+
+/* LOGO */
+
+.logo{
+    width:100%;
+    text-align:center;
+    padding-top:0px;
+}
+
+.logo img{
+    width:520px;
+    max-width:90%;
+    margin-top:-80px;
+}
+
+/* CONTENIDO */
+
+.contenedor{
+    width:100%;
+    text-align:center;
+    padding-top:0;
+    padding-bottom:20px;
+    transform:translateY(-70px);
+}
+
+/* PORTADA */
+
+.portada{
+    width:150px;
+    height:204px;
+    border-radius:20px;
+    overflow:hidden;
+    margin:auto;
+    margin-top:-65px;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+.portada img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* INFO */
+
+.info{
+    width:90%;
+    margin:auto;
+    margin-top:18px;
+
+    background:white;
+    border-radius:20px;
+    font-size:33px;
+
+    min-height:120px;
+
+    padding:20px 30px;
+
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+
+    text-align:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+        text-transform: uppercase;
+}
+
+#info{
+    display:inline-block;
+    text-align:center;
+        text-transform: uppercase;
+}
+
+.palabra{
+    display:inline-block;
+    white-space:nowrap;
+}
+    
+    
+/* BOTONES */
+
+.botones{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+    
+
+.respuesta{
+    text-align:center;
+}
+
+
+
+button{
+    width:170px;
+    height:80px;
+    font-size:25px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    background:white;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+    transition:0.2s;
+    font-weight:bold;
+}
+
+button:hover{
+    transform:scale(1.04);
+}
+
+/* PUNTOS */
+
+.filaInferior{
+    width:95%;
+    margin:25px auto 0 auto;
+}
+
+.panelPuntos{
+    width:300px;
+    margin-left:auto;
+    margin-right:0px;
+    color:white;
+    text-align:center;
+    position:relative;
+    top:-90px;
+
+    background:rgba(0,0,0,0.25);
+    border-radius:15px;
+}
+.panelPuntos h2{
+    margin-bottom:10px;
+    font-size:32px;
+}
+
+.radioPuntos{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    font-size:25px;
+}
+    
+    
+.filaBotones{
+    position:relative;
+    width:100%;
+    height:80px;
+}
+
+.volver{
+    position:absolute;
+    left:0;
+    top:0;
+}
+
+.respuesta{
+    position:absolute;
+    left:50%;
+    top:0;
+    transform:translateX(-50%);
+}
+
+.grupos{
+    position:absolute;
+    right:0;
+    top:20px;
+
+    display:flex;
+    gap:15px;
+}
+
+.grupos button{
+    width:140px;
+    height:60px;
+    font-size:22px;
+}
+
+.grupoA{
+    color:red;
+}
+
+.grupoB{
+    color:blue;
+}
+
+audio{
+    display:none;
+}
+    
+ .icono{
+    width:28px;
+    height:28px;
+    margin-right:1px;
+    vertical-align:middle;
+}
+    
+.espacio-grande{
+    display:inline-block;
+    width:40px;
+}
+
+.espacio-grande:last-child{
+    display:none;
+}
+    
+    
+			@media (max-width: 900px){
+
+                    
+                              
+                .portada{
+                    width: 110px;
+                    height: 145px;
+                    margin-top: -35px;
+                   border-radius: 18px;
+                    
+                }
+                .portada img{
+                        object-fit: cover;
+                        border-radius: 18px;
+                    }
+          
+                .logo img{
+                        margin-top:-80px;
+                    }
+                
+                   .logo img{
+                        margin-top: -50px;
+                        width: 380px;
+                    }
+
+                .contenedor{
+                        transform:translateY(-70px);
+                    }
+                
+ 
+                    #info{
+        width:100%;
+        text-align:center;
+    }
+
+    .info{
+         padding-left:15px;
+        padding-right:15px;
+            font-size:28px;
+
+    }
+                
+            .filaBotones{
+                display: grid !important;
+                grid-template-columns: 1fr 1fr;
+                grid-template-areas:
+                    "respuesta puntos"
+                    "volver grupos";
+                gap: 12px;
+                height: auto;
+                align-items: center;
+            }
+
+            /* RESET TOTAL REAL */
+            .respuesta,
+            .volver{
+                position: static !important;
+                transform: none !important;
+                margin: 0 !important;
+                top: auto !important;
+            }
+
+
+            /* IMPORTANTE: matar el offset del panel */
+                
+                
+                   .filaBotones{
+        align-content: start;
+    }
+                         .panelPuntos{
+        position: static !important;
+        grid-area: puntos;
+        text-align: center;
+		width: 100%;
+        justify-self: center;
+        transform: translateY(10px);
+        margin-left: -12px;
+
+    }
+
+            /* respuesta */
+            .respuesta{
+                grid-area: respuesta;
+                justify-self: start;
+            }
+
+            /* volver */
+            .volver{
+                grid-area: volver;
+                justify-self: start;
+            }
+
+            /* grupos */
+            .grupos{
+                grid-area: grupos;
+                display: flex;
+                justify-self: end;
+                gap: 10px;
+        margin-top: 10px;
+    
+            }
+
+            /* botones más chicos */
+            .grupos button{
+                width: 100px;
+                height: 50px;
+                font-size: 16px;
+            }
+                
+    .filaBotones{
+        margin-top: -12px;
+        row-gap: 4px;
+    }
+
+    .volver{
+        transform: translateY(-6px);
+    }
+                
+
+                
+            }
